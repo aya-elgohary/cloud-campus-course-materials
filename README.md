@@ -32,6 +32,16 @@ To share lecture materials and educational resources with students.
 ### 3. Teaching Assistants
 To upload supporting materials and help students access course resources.
 
+
+## Proposed Idea
+Cloud Campus is a proposed cloud-based service that provides a centralized space for university students to access and organize their course materials.
+
+The service will allow users to:
+- Store lecture notes and study materials.
+- Organize files by course and subject.
+- Access educational materials online.
+- Share resources with classmates.
+
 ## Expected Benefits
 - Easy access to educational materials anytime and anywhere.
 - Better organization of course files.
